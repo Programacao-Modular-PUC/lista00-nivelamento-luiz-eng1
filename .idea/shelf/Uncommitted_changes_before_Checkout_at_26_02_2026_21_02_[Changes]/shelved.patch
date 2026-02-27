@@ -1,0 +1,27 @@
+Index: src/atividade00/pm/Atividade00PM.java
+IDEA additional info:
+Subsystem: com.intellij.openapi.diff.impl.patch.BaseRevisionTextPatchEP
+<+>/*\r\n * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license\r\n * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Main.java to edit this template\r\n */\r\npackage atividade00.pm;\r\n\r\n/**\r\n *\r\n * @author glbra\r\n */\r\npublic class Atividade00PM {\r\n\r\n    /**\r\n     * @param args the command line arguments\r\n     */\r\n    public static void main(String[] args) {\r\n        // TODO code application logic here\r\n    }\r\n    \r\n}\r\n
+Subsystem: com.intellij.openapi.diff.impl.patch.CharsetEP
+<+>UTF-8
+===================================================================
+diff --git a/src/atividade00/pm/Atividade00PM.java b/src/atividade00/pm/Atividade00PM.java
+--- a/src/atividade00/pm/Atividade00PM.java	(revision 9a3fde325de2b5a8b5f6059515849f058b2f87d9)
++++ b/src/atividade00/pm/Atividade00PM.java	(date 1772150496172)
+@@ -8,13 +8,15 @@
+  *
+  * @author glbra
+  */
++
++import java.util.Scanner;
+ public class Atividade00PM {
+ 
+     /**
+      * @param args the command line arguments
+      */
+     public static void main(String[] args) {
+-        // TODO code application logic here
++
+     }
+     
+ }
